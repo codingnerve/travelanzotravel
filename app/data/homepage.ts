@@ -43,10 +43,14 @@ export interface FooterColumn {
   links: { label: string; href: string }[];
 }
 
-export const BRAND_NAME = "travelanzotravel.com";
+export const BRAND_NAME = "TRAVELANZO TRAVEL TECHSOLUTIONS INC";
+export const WEBSITE_DOMAIN = "travelanzotravel.com";
 export const PHONE_DISPLAY = "(888) 501-9006";
 export const PHONE_HREF = "tel:+18885019006";
 export const SUPPORT_EMAIL = "support@travelanzotravel.com";
+export const COMPANY_ADDRESS_LINE1 = "9901 Valley Ranch Pkwy E, Ste 1030";
+export const COMPANY_ADDRESS_LINE2 = "Irving, TX 75063";
+export const COMPANY_ADDRESS_FULL = `${COMPANY_ADDRESS_LINE1}, ${COMPANY_ADDRESS_LINE2}`;
 export const PROMO_CODE = "HELLO50";
 
 export const QUICK_ROUTE_PRESETS: QuickRoutePreset[] = [
@@ -196,40 +200,40 @@ export const FOOTER_COLUMNS: FooterColumn[] = [
     heading: "Explore",
     links: [
       { label: "Home", href: "/" },
-      { label: "About Us", href: "/#why-travelanzo" },
-      { label: "Contact", href: "/#contact-footer" },
-      { label: "24/7 Support", href: "/#travel-experts" },
-      { label: "FAQs", href: "/#popular-routes" },
+      { label: "About Us", href: "/about" },
+      { label: "Contact", href: "/contact" },
+      { label: "24/7 Support", href: "/support" },
+      { label: "FAQs", href: "/faq" },
     ],
   },
   {
     heading: "Flight Services",
     links: [
-      { label: "Flight Booking", href: "/#flight-search" },
-      { label: "Special Assistance", href: "/#travel-experts" },
-      { label: "Flight Deals", href: "/airlines" },
-      { label: "Group Travel", href: "/#travel-experts" },
+      { label: "Flight Booking", href: "/booking" },
+      { label: "Special Assistance", href: "/special-assistance" },
+      { label: "Flight Deals", href: "/flight-deals" },
+      { label: "Group Travel", href: "/group-travel" },
     ],
   },
   {
     heading: "Rail Services",
     links: [
-      { label: "Train Booking", href: "/#travel-experts" },
-      { label: "Train Deals", href: "/#travel-experts" },
-      { label: "Train Schedules", href: "/#travel-experts" },
-      { label: "24/7 Train Support", href: "/#travel-experts" },
-      { label: "Family Train Travel", href: "/#travel-experts" },
-      { label: "Business Train Travel", href: "/#travel-experts" },
+      { label: "Train Booking", href: "/train-booking" },
+      { label: "Train Deals", href: "/train-deals" },
+      { label: "Train Schedules", href: "/train-schedules" },
+      { label: "24/7 Train Support", href: "/train-support" },
+      { label: "Family Train Travel", href: "/family-train-travel" },
+      { label: "Business Train Travel", href: "/business-train-travel" },
     ],
   },
   {
     heading: "Car Rentals",
     links: [
       { label: "Car Rental Booking", href: "/cars" },
-      { label: "Airport Car Rental", href: "/cars" },
+      { label: "Airport Car Rental", href: "/cars/hertz" },
       { label: "Luxury Car Rental", href: "/cars/sixt" },
       { label: "SUV Car Rental", href: "/cars/enterprise" },
-      { label: "Long-Term Rental", href: "/cars" },
+      { label: "Long-Term Rental", href: "/cars/budget" },
     ],
   },
 ];

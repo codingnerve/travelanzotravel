@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import Image from "next/image";
 import { ArrowUpRight, Clock, Phone, ShieldCheck, X } from "lucide-react";
 import {
+  BRAND_NAME,
   PHONE_DISPLAY,
   PHONE_HREF,
   POPULAR_ROUTES,
@@ -189,7 +190,7 @@ export function PopularRoutes() {
 
               <p className="mt-4 text-sm leading-relaxed text-ink-secondary">
                 {selectedDeal.usualRange} Speak directly with a{" "}
-                travelanzotravel.com advisor to lock in flexible dates or apply
+                {BRAND_NAME} advisor to lock in flexible dates or apply
                 promo code{" "}
                 <span className="rounded bg-amber-soft px-1.5 py-0.5 font-mono font-semibold text-ink">
                   {PROMO_CODE}

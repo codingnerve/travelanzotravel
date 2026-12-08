@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import { BRAND_NAME } from "./data/homepage";
 import "./globals.css";
 
 const fraunces = Fraunces({
@@ -24,9 +25,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "travelanzotravel.com — Fly Smarter With Real Human Travel Support",
+  title: `${BRAND_NAME} — Fly Smarter With Real Human Travel Support`,
   description:
-    "Compare flexible flight routes, plan with confidence, and connect 24/7 with real travelanzotravel.com travel advisors from search to booking.",
+    `Compare flexible flight routes, plan with confidence, and connect 24/7 with real ${BRAND_NAME} travel advisors from search to booking.`,
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

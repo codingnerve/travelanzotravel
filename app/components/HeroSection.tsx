@@ -159,10 +159,10 @@ export function HeroSection({
             fill
             preload={true}
             sizes="(max-width: 1280px) 100vw, 1280px"
-            className="object-cover object-center opacity-75"
+            className="object-cover object-center opacity-95"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#17211F]/95 via-[#1C2623]/80 to-[#271C16]/65" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#17211F]/90 via-transparent to-[#17211F]/40" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B2D3D]/85 via-[#114357]/60 to-[#0D9488]/30" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B2D3D]/80 via-transparent to-[#0B2D3D]/25" />
         </div>
 
         {/* Hero Foreground Content */}
@@ -218,7 +218,7 @@ export function HeroSection({
 
             {/* Right Concierge Support Card */}
             <div className="lg:col-span-5">
-              <div className="rounded-3xl border border-white/20 bg-[#FAF6F0]/12 p-5 sm:p-6 backdrop-blur-xl shadow-[0_16px_40px_rgba(0,0,0,0.22)]">
+              <div className="rounded-3xl border border-white/30 bg-white/15 p-5 sm:p-6 backdrop-blur-xl shadow-[0_16px_40px_rgba(12,53,71,0.25)]">
                 <div className="flex items-start justify-between gap-4">
                   <div className="flex items-center gap-3.5">
                     <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl bg-card text-sage shadow-sm">

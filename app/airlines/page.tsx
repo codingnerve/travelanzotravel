@@ -8,7 +8,7 @@ import { BRAND_NAME } from "../data/homepage";
 export const metadata: Metadata = {
   title: `Cheap Flights & Airline Booking Guides | ${BRAND_NAME}`,
   description:
-    "Browse 60+ airline booking guides, compare global carriers, and get 24/7 human flight support with travelanzotravel.com.",
+    `Browse 60+ airline booking guides, compare global carriers, and get 24/7 human flight support with ${BRAND_NAME}.`,
 };
 
 export default function AirlinesPage() {

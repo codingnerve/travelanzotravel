@@ -216,8 +216,8 @@ export function AirlineDetailView({ airline }: AirlineDetailViewProps) {
 
   return (
     <div id="top">
-      {/* Warm Editorial Carrier Banner */}
-      <section className="bg-deep text-linen border-b border-white/10">
+      {/* Fresh Coastal Gradient Carrier Banner */}
+      <section className="bg-gradient-to-br from-[#0C3547] via-[#10475C] to-[#0E6B6B] text-linen border-b border-white/10">
         <div className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:px-8 lg:py-12">
           {/* Breadcrumb */}
           <nav

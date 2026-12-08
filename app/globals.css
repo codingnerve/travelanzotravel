@@ -1,21 +1,21 @@
 @import "tailwindcss";
 
 :root {
-  --bg-linen: #faf6f0;
-  --bg-sand: #f2ebe0;
-  --bg-card: #fffdf9;
-  --bg-deep: #182220;
-  --bg-deep-elevated: #212e2b;
-  --ink-primary: #1c1917;
-  --ink-secondary: #57534e;
-  --ink-muted: #78716c;
-  --border-warm: #e4dbcd;
-  --accent-terracotta: #c85a32;
-  --accent-terracotta-hover: #ae4925;
-  --accent-sage: #1f4e46;
-  --accent-sage-soft: #e6efec;
-  --accent-amber: #c98a2c;
-  --accent-amber-soft: #fbf2e1;
+  --bg-linen: #f7fafc;
+  --bg-sand: #ecf4f8;
+  --bg-card: #ffffff;
+  --bg-deep: #0c3547;
+  --bg-deep-elevated: #124559;
+  --ink-primary: #0f2532;
+  --ink-secondary: #435b68;
+  --ink-muted: #69818f;
+  --border-warm: #dde8ee;
+  --accent-terracotta: #ff5c39;
+  --accent-terracotta-hover: #e84724;
+  --accent-sage: #0d9488;
+  --accent-sage-soft: #e6faf6;
+  --accent-amber: #f59e0b;
+  --accent-amber-soft: #fef6e0;
 }
 
 @theme inline {
@@ -52,10 +52,11 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Subtle tactile paper grain overlay for warmth */
+/* Fresh sunlit ambient coastal & peach glow backdrop */
 .paper-grain {
-  background-image: radial-gradient(rgba(28, 25, 23, 0.03) 1px, transparent 0);
-  background-size: 20px 20px;
+  background-image:
+    radial-gradient(at 8% 0%, rgba(13, 148, 136, 0.07) 0px, transparent 48%),
+    radial-gradient(at 92% 4%, rgba(255, 92, 57, 0.07) 0px, transparent 45%);
 }
 
 /* Boarding-pass perforated horizontal rule */

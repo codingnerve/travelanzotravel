@@ -1,6 +1,6 @@
 import React from "react";
 import { DollarSign, Globe2, PhoneCall, Tag } from "lucide-react";
-import { TRUST_PILLARS, type TrustPillar } from "../data/homepage";
+import { BRAND_NAME, TRUST_PILLARS, type TrustPillar } from "../data/homepage";
 
 function PillarIcon({ icon }: { icon: TrustPillar["icon"] }) {
   switch (icon) {
@@ -31,7 +31,7 @@ export function WhyTravelersLove() {
             id="why-travelanzo-heading"
             className="mt-2 font-serif text-3xl font-semibold tracking-tight text-ink sm:text-4xl"
           >
-            What travelers love about travelanzotravel.com
+            What travelers love about {BRAND_NAME}
           </h2>
         </div>
         <p className="max-w-md text-sm leading-relaxed text-ink-secondary">

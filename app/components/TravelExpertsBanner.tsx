@@ -3,7 +3,12 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { Check, Copy, Info, Phone } from "lucide-react";
-import { PHONE_DISPLAY, PHONE_HREF, PROMO_CODE } from "../data/homepage";
+import {
+  BRAND_NAME,
+  PHONE_DISPLAY,
+  PHONE_HREF,
+  PROMO_CODE,
+} from "../data/homepage";
 
 export function TravelExpertsBanner() {
   const [copied, setCopied] = useState(false);
@@ -47,7 +52,7 @@ export function TravelExpertsBanner() {
               <div className="relative h-24 w-24 overflow-hidden rounded-full border-4 border-card bg-sand shadow-lg sm:h-28 sm:w-28">
                 <Image
                   src="/images/advisor-portrait.jpg"
-                  alt="Friendly travelanzotravel.com travel advisor ready to assist 24/7"
+                  alt={`Friendly ${BRAND_NAME} travel advisor ready to assist 24/7`}
                   fill
                   sizes="112px"
                   className="object-cover object-top"

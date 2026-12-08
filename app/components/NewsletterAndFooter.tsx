@@ -6,6 +6,8 @@ import { CheckCircle2, Info, Mail, MapPin, Phone, Send } from "lucide-react";
 import { TravelanzoLogo } from "./TravelanzoLogo";
 import {
   BRAND_NAME,
+  COMPANY_ADDRESS_LINE1,
+  COMPANY_ADDRESS_LINE2,
   FOOTER_COLUMNS,
   PHONE_DISPLAY,
   PHONE_HREF,
@@ -26,7 +28,7 @@ export function NewsletterAndFooter() {
   return (
     <footer
       id="contact-footer"
-      className="mt-auto bg-deep text-linen pt-14 pb-10"
+      className="mt-auto bg-gradient-to-b from-[#0C3547] to-[#092938] text-linen pt-14 pb-10"
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         {/* Newsletter Card */}
@@ -176,7 +178,9 @@ export function NewsletterAndFooter() {
                     LOCATION
                   </span>
                   <span className="mt-0.5 block text-xs leading-relaxed text-card">
-                    213 kindness circle Mcdoungh GA, 30252
+                    {COMPANY_ADDRESS_LINE1}
+                    <br />
+                    {COMPANY_ADDRESS_LINE2}
                   </span>
                 </div>
               </div>
@@ -208,10 +212,10 @@ export function NewsletterAndFooter() {
         <div className="mt-7 flex flex-col items-center justify-between gap-3 text-xs text-linen/55 sm:flex-row">
           <p>&copy; 2026 {BRAND_NAME}. All rights reserved.</p>
           <div className="flex items-center gap-6">
-            <Link href="#contact-footer" className="hover:text-linen transition-colors">
+            <Link href="/privacy-policy" className="hover:text-linen transition-colors">
               Privacy Policy
             </Link>
-            <Link href="#contact-footer" className="hover:text-linen transition-colors">
+            <Link href="/terms-and-conditions" className="hover:text-linen transition-colors">
               Terms &amp; Conditions
             </Link>
           </div>

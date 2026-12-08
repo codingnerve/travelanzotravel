@@ -128,10 +128,10 @@ export function CarRentalHero({
             fill
             preload={true}
             sizes="(max-width: 1280px) 100vw, 1280px"
-            className="object-cover object-center opacity-75"
+            className="object-cover object-center opacity-95"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#17211F]/92 via-[#1C2623]/75 to-[#271C16]/55" />
-          <div className="absolute inset-0 bg-gradient-to-t from-[#17211F]/90 via-transparent to-[#17211F]/40" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B2D3D]/82 via-[#114357]/55 to-[#0D9488]/25" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#0B2D3D]/80 via-transparent to-[#0B2D3D]/20" />
         </div>
 
         {/* Hero Foreground */}
