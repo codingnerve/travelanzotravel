@@ -1,26 +1,71 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-linen: #faf6f0;
+  --bg-sand: #f2ebe0;
+  --bg-card: #fffdf9;
+  --bg-deep: #182220;
+  --bg-deep-elevated: #212e2b;
+  --ink-primary: #1c1917;
+  --ink-secondary: #57534e;
+  --ink-muted: #78716c;
+  --border-warm: #e4dbcd;
+  --accent-terracotta: #c85a32;
+  --accent-terracotta-hover: #ae4925;
+  --accent-sage: #1f4e46;
+  --accent-sage-soft: #e6efec;
+  --accent-amber: #c98a2c;
+  --accent-amber-soft: #fbf2e1;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-linen: var(--bg-linen);
+  --color-sand: var(--bg-sand);
+  --color-card: var(--bg-card);
+  --color-deep: var(--bg-deep);
+  --color-deep-elevated: var(--bg-deep-elevated);
+  --color-ink: var(--ink-primary);
+  --color-ink-secondary: var(--ink-secondary);
+  --color-ink-muted: var(--ink-muted);
+  --color-border-warm: var(--border-warm);
+  --color-terracotta: var(--accent-terracotta);
+  --color-terracotta-hover: var(--accent-terracotta-hover);
+  --color-sage: var(--accent-sage);
+  --color-sage-soft: var(--accent-sage-soft);
+  --color-amber: var(--accent-amber);
+  --color-amber-soft: var(--accent-amber-soft);
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-linen);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Subtle tactile paper grain overlay for warmth */
+.paper-grain {
+  background-image: radial-gradient(rgba(28, 25, 23, 0.03) 1px, transparent 0);
+  background-size: 20px 20px;
+}
+
+/* Boarding-pass perforated horizontal rule */
+.ticket-perforation {
+  background-image: linear-gradient(
+    to right,
+    var(--border-warm) 50%,
+    transparent 50%
+  );
+  background-position: bottom;
+  background-size: 12px 1px;
+  background-repeat: repeat-x;
 }
