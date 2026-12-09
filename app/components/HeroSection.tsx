@@ -183,12 +183,21 @@ export function HeroSection({
               </div>
 
               <h1 className="mt-5 max-w-2xl font-serif text-4xl font-semibold leading-[1.06] tracking-tight text-card sm:text-5xl lg:text-[3.4rem]">
-                Fly smarter with fares built around your trip.
+                Your Journey Deserves More Than Just a Booking.
               </h1>
 
-              <p className="mt-4 max-w-xl text-base leading-relaxed text-linen/85 sm:text-lg">
-                Compare flexible routes, plan with confidence, and get live
-                travel support from search to booking.
+              <p className="mt-4 max-w-xl text-lg font-medium leading-snug text-linen sm:text-xl">
+                Travel Smarter. Travel Better. Travel with Confidence.
+              </p>
+
+              <p className="mt-3 max-w-xl text-base leading-relaxed text-linen/85 sm:text-lg">
+                Discover personalized travel solutions, thoughtfully selected
+                flight and hotel options, and dedicated assistance at every
+                step of your journey.
+              </p>
+
+              <p className="mt-3 font-mono text-[11px] font-semibold uppercase tracking-[0.14em] text-amber-300">
+                TRAVELANZO TRAVEL TECHSOLUTIONS INC
               </p>
 
               {/* Quick route chips */}
