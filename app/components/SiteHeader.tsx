@@ -34,9 +34,9 @@ export function SiteHeader() {
         <Link
           href="/"
           aria-label={`${BRAND_NAME} Home`}
-          className="focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-lg"
+          className="shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-terracotta rounded-lg"
         >
-          <TravelanzoLogo />
+          <TravelanzoLogo priority />
         </Link>
 
         {/* Tactile warm pill navigation */}
@@ -66,12 +66,13 @@ export function SiteHeader() {
         <div className="flex items-center gap-3">
           <a
             href={PHONE_HREF}
-            className="group inline-flex items-center gap-2.5 rounded-full bg-terracotta px-4 py-2 text-sm font-semibold text-card shadow-[0_2px_8px_rgba(200,90,50,0.25)] transition-all hover:bg-terracotta-hover hover:-translate-y-0.5 active:translate-y-0"
+            aria-label={`Call ${PHONE_DISPLAY}`}
+            className="group inline-flex shrink-0 items-center gap-2.5 rounded-full bg-terracotta p-2.5 sm:px-4 sm:py-2 text-sm font-semibold text-card shadow-[0_2px_8px_rgba(200,90,50,0.25)] transition-all hover:bg-terracotta-hover hover:-translate-y-0.5 active:translate-y-0"
           >
             <span className="relative flex h-5 w-5 items-center justify-center rounded-full bg-white/15">
               <Phone className="h-3 w-3" />
             </span>
-            <span className="font-mono tracking-tight">{PHONE_DISPLAY}</span>
+            <span className="hidden whitespace-nowrap font-mono tracking-tight sm:inline">{PHONE_DISPLAY}</span>
           </a>
 
           <button

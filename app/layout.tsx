@@ -24,10 +24,29 @@ const jetbrainsMono = JetBrains_Mono({
   display: "swap",
 });
 
+const SITE_DESCRIPTION = `Compare flexible flight routes, plan with confidence, and connect 24/7 with real ${BRAND_NAME} travel advisors from search to booking.`;
+
+const BRAND_LOGO = {
+  url: "/brand/travelanzo-travel-logo-white-bg.png",
+  width: 1200,
+  height: 307,
+  alt: "TravelanzoTravel – Plan • Book • Explore",
+};
+
 export const metadata: Metadata = {
+  metadataBase: new URL("https://travelanzotravel.com"),
   title: `${BRAND_NAME} — Fly Smarter With Real Human Travel Support`,
-  description:
-    `Compare flexible flight routes, plan with confidence, and connect 24/7 with real ${BRAND_NAME} travel advisors from search to booking.`,
+  description: SITE_DESCRIPTION,
+  openGraph: {
+    type: "website",
+    siteName: "TravelanzoTravel",
+    description: SITE_DESCRIPTION,
+    images: [BRAND_LOGO],
+  },
+  twitter: {
+    card: "summary_large_image",
+    images: [BRAND_LOGO.url],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

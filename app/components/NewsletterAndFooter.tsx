@@ -96,9 +96,9 @@ export function NewsletterAndFooter() {
         <div className="mt-14 grid gap-10 border-b border-white/10 pb-12 sm:grid-cols-2 lg:grid-cols-12">
           {/* Brand Summary */}
           <div className="lg:col-span-3">
-            <div className="inline-block rounded-2xl border border-white/10 bg-white/5 px-4 py-2.5">
-              <TravelanzoLogo variant="light" />
-            </div>
+            <Link href="/" aria-label={`${BRAND_NAME} Home`} className="inline-block">
+              <TravelanzoLogo variant="light" sizeClassName="h-11" />
+            </Link>
             <p className="mt-5 text-sm leading-relaxed text-linen/70">
               {BRAND_NAME} provides independent booking assistance for travelers
               looking to arrange flights, rent cars, compare fares, and get 24/7
