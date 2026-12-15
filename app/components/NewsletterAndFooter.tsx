@@ -211,12 +211,15 @@ export function NewsletterAndFooter() {
         {/* Bottom Legal Bar */}
         <div className="mt-7 flex flex-col items-center justify-between gap-3 text-xs text-linen/55 sm:flex-row">
           <p>&copy; 2026 {BRAND_NAME}. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
             <Link href="/privacy-policy" className="hover:text-linen transition-colors">
               Privacy Policy
             </Link>
             <Link href="/terms-and-conditions" className="hover:text-linen transition-colors">
               Terms &amp; Conditions
+            </Link>
+            <Link href="/cancellation-refund-policy" className="hover:text-linen transition-colors">
+              Cancellation &amp; Refund Policy
             </Link>
           </div>
         </div>
